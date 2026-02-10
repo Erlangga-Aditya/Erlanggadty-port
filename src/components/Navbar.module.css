@@ -1,0 +1,119 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid var(--bevel-dark);
+    box-shadow: 0 1px 0 var(--bevel-light);
+    background: var(--bg-color);
+    /* Ensure opacity */
+    /* margin-bottom removed */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    line-height: 1;
+    font-family: inherit;
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-style: italic;
+    color: #404040;
+    text-shadow: 1px 1px 0 #ffffff;
+}
+
+.logo a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ... existing .header, .logo ... */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 1001;
+    /* Above nav */
+}
+
+.bar {
+    width: 100%;
+    height: 3px;
+    background-color: #333;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--text-main);
+    font-size: 1rem;
+    font-weight: bold;
+    display: block;
+    /* For bigger hit area on mobile */
+}
+
+.nav a:hover {
+    text-decoration: underline;
+    color: #000080;
+    /* Active classic blue */
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .header {
+        position: relative;
+        /* For absolute positioning of nav */
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        position: absolute;
+        top: 100%;
+        /* Just below the header */
+        left: 0;
+        right: 0;
+        background-color: #e0e0e0;
+        /* Slightly darker than header to distinguish */
+        border-bottom: 2px solid var(--bevel-dark);
+        border-top: 1px solid var(--bevel-light);
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-in-out;
+        z-index: 1000;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .nav.active {
+        max-height: 300px;
+        /* Expands to fit content */
+        padding: 1rem 0;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    /* Animation note: Complex burger animation skipped for simplicity */
+}

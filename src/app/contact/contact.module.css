@@ -1,0 +1,163 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    /* Adjust for navbar */
+    background: #d4d4d4;
+    padding: 20px;
+}
+
+.emailWindow {
+    width: 100%;
+    max-width: 600px;
+    background: #c0c0c0;
+    border: 2px solid;
+    border-top-color: #fff;
+    border-left-color: #fff;
+    border-right-color: #404040;
+    border-bottom-color: #404040;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.titleBar {
+    background: linear-gradient(90deg, #000080, #1084d0);
+    padding: 4px 8px;
+    color: #fff;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+}
+
+.titleText {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.windowControls {
+    display: flex;
+    gap: 2px;
+}
+
+.controlBtn {
+    width: 16px;
+    height: 14px;
+    background: #c0c0c0;
+    border: 1px outset #fff;
+    font-size: 10px;
+    line-height: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    cursor: pointer;
+}
+
+.menuBar {
+    display: flex;
+    gap: 15px;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    border-bottom: 1px solid #808080;
+}
+
+.menuItem {
+    cursor: pointer;
+}
+
+.menuItem:hover {
+    text-decoration: underline;
+}
+
+.toolBar {
+    display: flex;
+    gap: 10px;
+    padding: 8px;
+    border-bottom: 1px solid #808080;
+    background: #d4d4d4;
+}
+
+.toolBtn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.7rem;
+    cursor: pointer;
+    padding: 4px 8px;
+    border: 1px solid transparent;
+}
+
+.toolBtn:hover {
+    border: 1px outset #fff;
+    background: #e0e0e0;
+}
+
+.toolIcon {
+    font-size: 1.2rem;
+}
+
+.formArea {
+    padding: 15px;
+    background: #d4d4d4;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inputGroup {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.label {
+    width: 60px;
+    text-align: right;
+    font-size: 0.85rem;
+    color: #444;
+}
+
+.input {
+    flex: 1;
+    padding: 4px 8px;
+    border: 2px inset #fff;
+    background: #fff;
+    outline: none;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.input:focus {
+    background: #ffffe0;
+}
+
+.messageArea {
+    border: 2px inset #fff;
+    background: #fff;
+    font-family: monospace;
+    font-size: 1rem;
+    padding: 10px;
+    outline: none;
+    resize: vertical;
+    min-height: 200px;
+}
+
+.messageArea:focus {
+    background: #ffffe0;
+}
+
+.statusBar {
+    padding: 4px 8px;
+    border-top: 2px inset #fff;
+    font-size: 0.8rem;
+    color: #555;
+    display: flex;
+    justify-content: space-between;
+}

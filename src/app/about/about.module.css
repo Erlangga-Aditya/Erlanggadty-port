@@ -1,0 +1,187 @@
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    color: #333;
+}
+
+@media (min-width: 768px) {
+    .container {
+        grid-template-columns: 300px 1fr;
+    }
+}
+
+/* Profile Section (Left) */
+.profileCard {
+    background: #e0e0e0;
+    border: 2px solid;
+    border-top-color: #fff;
+    border-left-color: #fff;
+    border-right-color: #404040;
+    border-bottom-color: #404040;
+    padding: 4px;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.innerProfile {
+    background: #c0c0c0;
+    border: 2px solid;
+    border-top-color: #808080;
+    border-left-color: #808080;
+    border-right-color: #fff;
+    border-bottom-color: #fff;
+    padding: 20px;
+    text-align: center;
+    height: 100%;
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    background: #000;
+    margin: 0 auto 20px;
+    border: 4px inset #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.pixelImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    image-rendering: pixelated;
+}
+
+.nameTitle {
+    font-family: "Arial Black", sans-serif;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.jobTitle {
+    font-family: monospace;
+    color: #555;
+    margin-bottom: 20px;
+    background: #fff;
+    display: inline-block;
+    padding: 2px 8px;
+    border: 1px solid #888;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.statItem {
+    background: #d4d4d4;
+    padding: 5px;
+    border: 1px inset #fff;
+    font-size: 0.8rem;
+}
+
+.statLabel {
+    font-weight: bold;
+    display: block;
+    font-size: 0.7rem;
+    color: #555;
+}
+
+/* Main Content (Right) */
+.mainContent {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sectionCard {
+    background: #fff;
+    border: 2px solid #000;
+    padding: 25px;
+    position: relative;
+    box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.2);
+}
+
+.cardHeader {
+    position: absolute;
+    top: -12px;
+    left: 20px;
+    background: #000080;
+    color: #fff;
+    padding: 0 10px;
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 1rem;
+}
+
+.bioText {
+    line-height: 1.8;
+    font-family: "Courier New", monospace;
+    font-size: 1rem;
+}
+
+.timeline {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.timelineItem {
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 20px;
+    border-left: 2px dashed #999;
+}
+
+.timelineItem::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: #000080;
+    border-radius: 50%;
+}
+
+.year {
+    font-weight: bold;
+    background: #eee;
+    padding: 2px 6px;
+    font-size: 0.8rem;
+    margin-bottom: 5px;
+    display: inline-block;
+}
+
+.techStack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.techBadge {
+    background: #f0f0f0;
+    border: 1px solid #333;
+    padding: 5px 10px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    box-shadow: 2px 2px 0 #000;
+    transition: transform 0.1s;
+}
+
+.techBadge:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 0 #000;
+    background: #ff0;
+}
