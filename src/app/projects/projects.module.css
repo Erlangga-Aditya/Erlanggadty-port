@@ -220,7 +220,7 @@
 
 .certGrid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
 }
 
@@ -228,7 +228,8 @@
     background: #fff;
     border: 8px solid #654321;
     /* Wood frame style */
-    padding: 20px;
+    padding: 15px;
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -239,13 +240,13 @@
 }
 
 .certCard:hover {
-    transform: scale(1.05);
+    transform: scale(1.02);
 }
 
 .certSeal {
     font-size: 2rem;
     color: gold;
-    margin-top: auto;
+    margin-top: 10px;
     text-shadow: 1px 1px 0 #999;
 }
 
@@ -258,5 +259,14 @@
     .grid {
         grid-template-columns: 1fr;
         padding: 0 10px;
+    }
+
+    .certGrid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .certSection {
+        padding: 15px;
     }
 }
